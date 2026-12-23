@@ -1,0 +1,11 @@
+[package]
+name = "freefall-pycompat"
+description = "How Python str and re read characters, for the Rust brain: generated character tables and a pattern translator for fancy-regex"
+version.workspace = false
+edition.workspace = false
+rust-version.workspace = true
+license.workspace = false
+publish.workspace = true
+
+[dependencies]
+fancy-regex.workspace = true
